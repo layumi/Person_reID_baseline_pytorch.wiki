@@ -1,19 +1,23 @@
 Welcome to the Person_reID_baseline_pytorch wiki!
 
+## Tutorial
+* [8 min Tutorial](https://github.com/layumi/Person_reID_baseline_pytorch/blob/master/tutorial/README.md)
+* [Answer](https://github.com/layumi/Person_reID_baseline_pytorch/blob/master/tutorial/Answers_to_Quick_Questions.md)
+
 ## Table of contents
-* [Features](#features)
-* [Some News](#some-news)
-* [Trained Model](#trained-model)
-* [Prerequisites](#prerequisites)
-* [Getting Started](#getting-started)
-    * [Installation](#installation)
-    * [Dataset Preparation](#dataset--preparation)
-    * [Train](#train)
-    * [Test](#test)
-    * [Evaluation](#evaluation)
-* [Tips for training with other datasets](#tips)
-* [Citation](#citation)
-* [Related Repos](#related-repos)
+* [Features](https://github.com/layumi/Person_reID_baseline_pytorch/features)
+* [Some News](https://github.com/layumi/Person_reID_baseline_pytorch/some-news)
+* [Trained Model](https://github.com/layumi/Person_reID_baseline_pytorch/trained-model)
+* [Prerequisites](https://github.com/layumi/Person_reID_baseline_pytorch/prerequisites)
+* [Getting Started](https://github.com/layumi/Person_reID_baseline_pytorch/getting-started)
+    * [Installation](https://github.com/layumi/Person_reID_baseline_pytorch/installation)
+    * [Dataset Preparation](https://github.com/layumi/Person_reID_baseline_pytorch/dataset--preparation)
+    * [Train](https://github.com/layumi/Person_reID_baseline_pytorch/train)
+    * [Test](https://github.com/layumi/Person_reID_baseline_pytorch/test)
+    * [Evaluation](https://github.com/layumi/Person_reID_baseline_pytorch/evaluation)
+* [Tips for training with other datasets](https://github.com/layumi/Person_reID_baseline_pytorch/tips)
+* [Citation](https://github.com/layumi/Person_reID_baseline_pytorch/citation)
+* [Related Repos](https://github.com/layumi/Person_reID_baseline_pytorch/related-repos)
 
 ## Related Repos
 1. [Pedestrian Alignment Network](https://github.com/layumi/Pedestrian_Alignment) ![GitHub stars](https://img.shields.io/github/stars/layumi/Pedestrian_Alignment.svg?style=flat&label=Star)
